@@ -341,7 +341,7 @@ Whisper can generate punctuation and capitalization as part of its learned trans
 
 ## 15. Transcription Results
 
-The following results were recorded during the practical exercises using the same reference transcription.
+The following results were recorded during the practical exercises.
 
 | Speech Recognition Method | WER | CER |
 | --- | ---: | ---: |
@@ -352,13 +352,15 @@ The following results were recorded during the practical exercises using the sam
 
 ### Key Observations
 
-- Applying pre-emphasis improved the Google Web Speech transcription results.
-- Whisper Base produced lower error rates than Google Web Speech in this example.
+- Applying pre-emphasis improved the recorded Google Web Speech transcription results.
+- Whisper Base produced lower recorded error rates than Google Web Speech in this example.
 - Whisper Medium produced the lowest recorded WER and CER.
 - Whisper generated more readable text containing punctuation and capitalization.
 - Increasing model size improved transcription accuracy in this particular experiment.
 
 These results are specific to the audio recording used during the practical exercises and do not guarantee the same performance on every recording.
+
+For a fair comparison, the reference transcription and text transformations should remain consistent across all evaluations.
 
 ---
 
@@ -474,7 +476,90 @@ The gTTS library requires an internet connection to generate speech through Goog
 
 ---
 
-## 21. Key Takeaways
+## 21. Modern Practices and Future of Speech Recognition
+
+Speech recognition continues to evolve through advancements in Transformer-based models, audio processing, and natural language processing.
+
+### Modern Practices and Applications
+
+Transformer-based models have improved speech recognition accuracy, contextual understanding, and adaptability to different speech patterns and recording conditions.
+
+Modern applications of speech recognition and related audio technologies include:
+
+- **Virtual Assistants:** Understanding spoken commands and performing tasks.
+- **Business and Data Analysis:** Transcribing meetings, analyzing customer calls, and extracting actionable insights.
+- **Customer Service:** Automating spoken interactions and reducing the workload on human agents.
+- **Language Learning:** Helping users practice pronunciation and receive feedback.
+- **Speaker Recognition:** Identifying or verifying individuals based on their vocal characteristics.
+- **Sonification:** Converting data into sound to help identify patterns and anomalies.
+- **Accessibility:** Providing speech-to-text tools and voice-controlled interfaces.
+
+Speaker recognition and sonification are related audio technologies rather than speech-to-text techniques.
+
+### Challenges and Limitations
+
+Despite significant advancements, speech recognition systems continue to face several challenges:
+
+- **Accents and Dialects:** Recognizing speech from diverse populations with different pronunciation patterns.
+- **Multilingual Support:** Accurately transcribing conversations in which speakers switch between languages.
+- **Background Noise:** Recognizing speech in noisy environments.
+- **Contextual Understanding:** Interpreting conversational meaning, sarcasm, idioms, and cultural references through related natural language processing techniques.
+- **Privacy and Ethical Concerns:** Protecting sensitive audio data and ensuring appropriate user consent.
+- **Evolving Language:** Adapting to new words, slang, jargon, and specialized terminology.
+
+Addressing these challenges remains an important area of research and development.
+
+### Future Directions
+
+Several areas of development may shape the future of speech recognition.
+
+#### Multimodal Interfaces
+
+Combining speech recognition with other forms of input, such as gestures and facial expressions, to create more natural and intuitive interactions.
+
+#### Edge Computing
+
+Processing audio closer to its source, such as directly on a user's device, rather than relying entirely on remote cloud servers.
+
+Potential benefits include:
+
+- Reduced latency
+- Faster response times
+- Improved privacy
+- Reduced dependence on cloud computing
+
+#### Enhanced Personalization
+
+Adapting speech recognition systems to individual speech patterns, preferences, and previous interactions.
+
+Personalization may help create more natural and conversational experiences.
+
+#### Real-Time Translation
+
+Combining speech recognition with language translation to improve communication between people who speak different languages.
+
+Potential applications include international business, global collaboration, travel, and personal interactions.
+
+#### Healthcare
+
+Using speech recognition to support healthcare professionals with tasks such as:
+
+- Medical dictation
+- Updating patient records
+- Documenting clinical observations
+- Interacting with healthcare systems using voice commands
+
+Future systems may become better at recognizing specialized medical terminology and understanding clinical context.
+
+Medical transcriptions and clinical decisions require appropriate professional oversight.
+
+These advancements may improve the accuracy, efficiency, accessibility, and adaptability of speech recognition systems.
+
+For more information, see [Future of Speech Recognition](./FutureOfSpeechRecognition.md).
+
+---
+
+## 22. Key Takeaways
 
 Throughout this section, we developed a foundation in speech recognition and audio processing by combining theoretical concepts with practical Python implementations.
 
@@ -493,5 +578,7 @@ We learned how to:
 - Transcribe multiple audio files.
 - Export transcription results into a structured CSV file.
 - Convert written text into spoken audio.
+- Understand the challenges and limitations of speech recognition systems.
+- Explore modern applications and future directions of speech recognition technology.
 
 These concepts provide a foundation for developing AI-powered applications that process, analyze, and generate audio.
